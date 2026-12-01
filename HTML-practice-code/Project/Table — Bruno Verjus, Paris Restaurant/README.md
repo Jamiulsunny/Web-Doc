@@ -4,7 +4,7 @@ A luxurious, editorial-grade restaurant website designed for **Table by Bruno Ve
 
 Built strictly with clean, semantic **HTML5** and modern **CSS3**, this project delivers a bespoke fine-dining digital presence with zero JavaScript, frameworks, or runtime dependencies.
 
----
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🍽️ Project Overview
 
