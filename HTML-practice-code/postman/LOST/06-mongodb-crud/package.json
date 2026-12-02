@@ -1,0 +1,15 @@
+
+{
+  "name": "06-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Node.js Express MongoDB CRUD Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
