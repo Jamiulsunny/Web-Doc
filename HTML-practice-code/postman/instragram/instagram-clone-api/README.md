@@ -7,13 +7,13 @@ Perfect for testing with **Postman** + **MongoDB**.
 
 ## Features (No Login)
 
-| Resource   |                                    Endpoints                                                  |
-|-----------|------------------------------------------------------------------------------------------------|
-| **Users** | Get all, get by id/username, update profile, follow/unfollow, followers, following, user posts |
-| **Posts** | Create, get all (explore), get one, delete, feed, like/unlike, likes list |
+| Resource     |                                    Endpoints                                                  |
+|--------------|------------------------------------------------------------------------------------------------|
+| **Users**    | Get all, get by id/username, update profile, follow/unfollow, followers, following, user posts |
+| **Posts**    | Create, get all (explore), get one, delete, feed, like/unlike, likes list |
 | **Comments** | Add, get, delete, like |
-| **Stories** | Create, get active, get by user, view, delete (24h expiry) |
-| **Search** | Search users + posts by keyword |
+| **Stories**  | Create, get active, get by user, view, delete (24h expiry) |
+| **Search**   | Search users + posts by keyword |
 
 ---
 
