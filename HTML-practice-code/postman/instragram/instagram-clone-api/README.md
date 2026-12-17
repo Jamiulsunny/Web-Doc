@@ -3,7 +3,7 @@
 Backend practice project – Instagram-style REST API **without authentication**.  
 Perfect for testing with **Postman** + **MongoDB**.
 
----
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Features (No Login)
 
