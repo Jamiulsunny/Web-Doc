@@ -1,4 +1,4 @@
-# Noor-ul-Huda (নূরুল হুদা) — Quranic & Islamic Digital Platform
+# Noor-ul-Huda (নূরুল হুদা) — Quranic & Islamic Digital Platform.
 
 A complete, production-oriented React.js + Vite Islamic digital platform built with verified open Islamic data sources, bilingual English & Bangla support, authentic Tafsir, Hadith collections, Daily Amol, Digital Tasbih, Prayer Times, Qibla Compass, Hijri Calendar, Zakat Calculator, and Ramadan Companion.
 
@@ -13,7 +13,7 @@ A complete, production-oriented React.js + Vite Islamic digital platform built w
 8. **Quran Learning Center & Islamic Knowledge**: Interactive Qaida & Tajweed lessons with quizzes, plus authentic articles.
 9. **Zakat Calculator & Ramadan Companion**: Complete 2.5% Zakat estimator with Nisab guidance and a 30-day fasting/Juz Khatam tracker.
 
-## Quick Start in VS Code
+## Quick Start in VS Code.
 ```bash
 npm install
 cp .env.example .env
