@@ -1,5 +1,5 @@
 # SpaceType — 3D Space Racing & Multiplayer Typing Platform
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Structure
 - `frontend/`: React + TypeScript + Vite + Tailwind CSS + Three.js / React Three Fiber + Zustand
 - `backend/`: Node.js + Express + TypeScript + MongoDB (Mongoose) + Socket.IO + JWT
