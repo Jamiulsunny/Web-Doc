@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #070B18;
+  color: #F8FAFC;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: rgba(19, 31, 53, 0.78);
+  backdrop-filter: blur(12px);
+  border: 1px solid #26344D;
+}
+
+.neon-border {
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.2);
+}
+
+.neon-text {
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.55);
+}
