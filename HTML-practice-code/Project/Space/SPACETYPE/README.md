@@ -13,7 +13,7 @@ Copy-Item .env.example .env
 npm install
 npm run dev
 ```
-
+                                   ----------------------------------------------------
 ### 2. Frontend
 ```powershell
 cd frontend
